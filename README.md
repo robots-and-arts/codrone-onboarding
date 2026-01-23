@@ -6,9 +6,17 @@ To get started, read the information manual included in the box of each drone to
 
 ## [0] General notes
 
-The SRC currently has 4 drones available for use: `001`, `002`, `003`, `004`. The boxes, drones, and controllers are each labelled with numbers; please return drones, controllers, and all accessories to their respective boxes after use!
+The SRC currently has 4 drones available for use: `001`, `002`, `003`, `004`. The boxes, drones, and controllers are each labelled with numbers; please return drones and controllers to their respective boxes after use!
 
-## [1] Programming drones
+## [1] Charging drone batteries
+
+![drone battery boxes](assets/batteries.jpeg)
+
+Drone batteries, chargers, and red USB cables should be stored in the two boxes pictured above, which are stored on the bottom shelf of the cart containing the drones. **Do not leave batteries inside the drones when putting them back in their boxes.**
+
+Please help maintain our stock of charged batteries! While you are working with a drone, plug in two uncharged batteries. Once they are fully charged, the red LED indicator on the charger will dim and you can move them to the charged box.
+
+## [2] Programming drones
 
 To control a drone programmatically, first connect the controller to your computer with the red USB cable. If your computer doesn't have a USB-A port, use a USB-A to USB-C adapter (can be found on the cart where the drones are stored).
 
@@ -16,7 +24,7 @@ For quick setup, open the [Python for Robolink](https://codrone.robolink.com/edu
 
 If you prefer using your own IDE, you can set up a local environment and install the [`codrone_edu`](https://pypi.org/project/codrone-edu/) package.
 
-## [2] Python documentation
+## [3] Python documentation
 
 Here are some links you might find helpful:
 - [Robolink Docs - Drone Function Documentation](https://docs.robolink.com/docs/CoDroneEDU/Python/Drone-Function-Documentation)
